@@ -75,6 +75,10 @@ To preserve execution history and trend charts, copy the previous report history
 ```bash
 rmdir /S /Q allure-results
 ```
+For linux/ MacOs
+```bash
+rm -rf allure-results
+```
 
 ### Step 2: Create Fresh Results Directory
 
@@ -86,6 +90,11 @@ mkdir allure-results
 
 ```bash
 xcopy /E /I /Y "allure-report\history" "allure-results\history"
+```
+For linux/ Mac
+```bash
+mkdir -p allure-results/history
+cp -r allure-report/history/* allure-results/history/
 ```
 
 Expected files:
